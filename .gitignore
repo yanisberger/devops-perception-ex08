@@ -1,0 +1,23 @@
+# ROS2 build artifacts
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# YOLO weights (downloaded at runtime)
+*.pt
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Large raw recordings - keep only the processed ones in media/
+*.mov.original
